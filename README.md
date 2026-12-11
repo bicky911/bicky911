@@ -1,11 +1,25 @@
 # Hi, I'm Bicky
 
-I build browser extensions and small web tools with JavaScript and TypeScript. Here are a few projects:
+**Independent software developer | AI experimenter**
 
-- [NarraTrace](https://github.com/bicky911/NarraTrace) reads webpages aloud and highlights the word being spoken.
-- [BDRIS AI Co-Pilot](https://github.com/bicky911/bdris-ai-copilot) helps prepare BDRIS forms from documents, with the operator reviewing the details before submitting.
-- [FlowFlick](https://github.com/bicky911/FlowFlick) adds playback controls and optional filters for Shorts and Reels.
+I build practical software and explore how AI models perform on real tasks. I am especially interested in frontier and open-source language models, reasoning, coding agents, multimodal systems, and reliable API integration.
 
-I also keep a couple of smaller projects here, including [FlowFleck](https://github.com/bicky911/FlowFleck) and [lyrics-server](https://github.com/bicky911/lyrics-server).
+## Projects
 
-[Quora](https://www.quora.com/profile/Mohaiminul-Islam-Bicky)
+- **[NarraTrace](https://github.com/bicky911/NarraTrace)** — A Chrome extension for webpage narration, synchronized word highlighting, and a Focus Reader. The repository includes a test harness.
+- **[BDRIS AI Co-Pilot](https://github.com/bicky911/bdris-ai-copilot)** — A Gemini-assisted document extraction and form-preparation tool. The operator reviews extracted information and remains responsible for OTP and final submission.
+- **[Sonic Engine](https://github.com/bicky911/sonic-engine-android)** — Research and feasibility planning for an independent Android USB audio player. This project is currently documentation and technical validation, not a completed audio engine.
+- **[Frontier AI Field Notes](https://github.com/bicky911/frontier-ai-field-notes)** — Public, reproducible experiments comparing AI models on practical tasks. Reports will identify the exact model, prompts, evaluation method, date, and limitations.
+
+## What I explore
+
+- Reasoning and problem-solving
+- Coding, debugging, and tool use
+- Instruction following and reliability
+- Multimodal AI and practical API integration
+- Local and open-source model capabilities
+
+## How I work
+
+I prefer reproducible experiments over marketing claims. I aim to publish the task, model/version, prompt, evaluation criteria, observed result, and limitations. I distinguish measured results from subjective impressions and do not claim tests I have not run.
+
