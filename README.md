@@ -9,7 +9,7 @@ I build practical software and explore how AI models perform on real tasks. I am
 - **[NarraTrace](https://github.com/bicky911/NarraTrace)** — A Chrome extension for webpage narration, synchronized word highlighting, and a Focus Reader. The repository includes a test harness.
 - **[BDRIS AI Co-Pilot](https://github.com/bicky911/bdris-ai-copilot)** — A Gemini-assisted document extraction and form-preparation tool. The operator reviews extracted information and remains responsible for OTP and final submission.
 - **[Sonic Engine](https://github.com/bicky911/sonic-engine-android)** — Research and feasibility planning for an independent Android USB audio player. This project is currently documentation and technical validation, not a completed audio engine.
-- **[Frontier AI Field Notes](https://github.com/bicky911/frontier-ai-field-notes)** — Public, reproducible experiments comparing AI models on practical tasks. Reports will identify the exact model, prompts, evaluation method, date, and limitations.
+- **[Frontier AI Field Notes](https://github.com/bicky911/frontier-ai-field-notes)** — A no-API, manual evaluation project comparing AI models through free chat interfaces. Reports will identify the displayed model label, prompts, evaluation method, date, and limitations.
 
 ## What I explore
 
